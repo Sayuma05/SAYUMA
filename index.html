@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SAYUMA — Streetwear angolano. A tua presença, sem tradução.">
+  <meta name="theme-color" content="#000000">
+  <title>SAYUMA — Streetwear Angolano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">
+      <img src="assets/logo-sayuma.png" alt="SAYUMA">
+      SAYUMA
+    </a>
+    <div class="nav__links">
+      <a href="index.html" class="nav__link nav__link--active">Início</a>
+      <a href="produtos.html" class="nav__link">Produtos</a>
+      <a href="sobre.html" class="nav__link">Sobre</a>
+      <a href="faq.html" class="nav__link">FAQ</a>
+      <a href="contactos.html" class="nav__link">Contactos</a>
+    </div>
+    <button class="nav__toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav__menu-overlay">
+    <a href="index.html" class="nav__link">Início</a>
+    <a href="produtos.html" class="nav__link">Produtos</a>
+    <a href="sobre.html" class="nav__link">Sobre</a>
+    <a href="faq.html" class="nav__link">FAQ</a>
+    <a href="contactos.html" class="nav__link">Contactos</a>
+  </div>
+
+  <!-- HERO EDITORIAL -->
+  <section class="hero">
+    <div class="hero__esquerda">
+      <p class="hero__slogan">Streetwear Angolano — NOVA GERAÇÃO</p>
+      <h1 class="titulo-gigante hero__titulo">
+        SAYUMA
+        <span>A tua presença, sem tradução.<br>Streetwear autêntico feito em Angola.</span>
+      </h1>
+      <p class="hero__descricao">Peças desenhadas para quem vive com atitude. Cada t-shirt é uma declaração de identidade, cultura e estilo.</p>
+      <div class="hero__botoes">
+        <a href="produtos.html" class="btn btn--preto">Explorar Colecção</a>
+        <a href="sobre.html" class="btn btn--outline">Conhecer a Marca</a>
+      </div>
+    </div>
+    <div class="hero__direita">
+      <img src="images/grupo-sete.jpeg" alt="SAYUMA Colecção" class="hero__imagem">
+      <span class="hero__etiqueta--topo">SY / 2027</span>
+      <span class="hero__etiqueta">Est. Angola</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee__conteudo">
+      <span>SAYUMA</span>
+      <span class="destaque">•</span>
+      <span>NOVA GERAÇÃO</span>
+      <span class="destaque">•</span>
+      <span>STREETWEAR</span>
+      <span class="destaque">•</span>
+      <span>ANGOLA</span>
+      <span class="destaque">•</span>
+      <span>CULTURA</span>
+      <span class="destaque">•</span>
+      <span>IDENTIDADE</span>
+      <span class="destaque">•</span>
+      <span>SAYUMA</span>
+      <span class="destaque">•</span>
+      <span>NOVA GERAÇÃO</span>
+      <span class="destaque">•</span>
+      <span>STREETWEAR</span>
+      <span class="destaque">•</span>
+      <span>ANGOLA</span>
+      <span class="destaque">•</span>
+      <span>CULTURA</span>
+      <span class="destaque">•</span>
+      <span>IDENTIDADE</span>
+      <span class="destaque">•</span>
+    </div>
+  </div>
+
+  <!-- COLECÇÃO EDITORIAL -->
+  <section class="seccao">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: var(--esp-2xl); flex-wrap: wrap; gap: var(--esp-md);">
+        <div>
+          <p class="titulo-sub" style="margin-bottom: var(--esp-sm);">NOVA GERAÇÃO</p>
+          <h2 class="titulo-grande">T-Shirts<br>Oversized</h2>
+        </div>
+        <a href="produtos.html" class="btn btn--outline btn--small">Ver Todos →</a>
+      </div>
+      
+      <div class="coleccao-grid" id="destaquesGrelha">
+        <!-- Renderizado via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CARROSSEL EDITORIAL -->
+  <section class="carrossel">
+    <div class="carrossel__track" id="carrosselTrack">
+      <!-- Renderizado via JavaScript -->
+    </div>
+  </section>
+
+  <!-- LOOKBOOK 1 — Editorial -->
+  <section class="lookbook">
+    <div class="lookbook__imagem" style="aspect-ratio: 3/2;">
+      <img src="images/grupo-tres-preto-cinzento-castanho.jpeg" alt="SAYUMA Grupo" style="object-position: center center;">
+    </div>
+    <div class="lookbook__texto">
+      <p class="titulo-sub" style="color: var(--vermelho); margin-bottom: var(--esp-md);">Design Editorial</p>
+      <h2 class="lookbook__titulo">NOVA<br>GERAÇÃO</h2>
+      <p>Cada peça da colecção NOVA GERAÇÃO carrega uma estampa editorial inspirada em revistas de moda, celebrando a cultura africana com linguagem contemporânea. Versões em Bege, Branco, Preto e Cinzento.</p>
+      <a href="produtos.html" class="btn btn--branco">Explorar Colecção</a>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK 2 — Logo -->
+  <section class="lookbook">
+    <div class="lookbook__texto">
+      <p class="titulo-sub" style="color: var(--vermelho); margin-bottom: var(--esp-md);">Logo SAYUMA</p>
+      <h2 class="lookbook__titulo">Minimal<br>Identity</h2>
+      <p>A linha Logo apresenta o símbolo SAYUMA no peito, em design minimalista e sofisticado. Para quem prefere uma declaração mais subtil mas igualmente poderosa.</p>
+      <a href="produtos.html" class="btn btn--branco">Ver Produtos</a>
+    </div>
+    <div class="lookbook__imagem" style="aspect-ratio: 4/3;">
+      <img src="images/casal-preto-branco.jpeg" alt="SAYUMA Logo" style="object-position: center center;">
+    </div>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto animar">
+    <h2 class="manifesto__titulo">Cultura.<br>Actitude.<br>Identidade.</h2>
+    <p class="manifesto__texto">A SAYUMA nasce em Angola com a visão de criar peças que falam por si. Streetwear autêntico para quem vive com presença e não precisa de tradução.</p>
+    <p class="manifesto__slogan">"A tua presença, sem tradução."</p>
+    <a href="sobre.html" class="btn btn--vermelho">Conhecer a SAYUMA</a>
+  </section>
+
+  <!-- GRUPO EDITORIAL — Original format: all 3:4 -->
+  <section class="seccao" style="padding: var(--esp-4xl) 0;">
+    <div class="container">
+      <p class="titulo-sub" style="text-align: center; margin-bottom: var(--esp-xl);">A Marca em Movimento</p>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-lg);">
+        <div style="aspect-ratio: 3/4; overflow: hidden; border: 1px solid #E5E5E5;">
+          <img src="images/grupo-tres.jpeg" alt="SAYUMA" style="width: 100%; height: 100%; object-fit: cover; object-position: center 10%;">
+        </div>
+        <div style="aspect-ratio: 3/4; overflow: hidden; border: 1px solid #E5E5E5;">
+          <img src="images/grupo-tres-mulheres.jpeg" alt="SAYUMA" style="width: 100%; height: 100%; object-fit: cover; object-position: center 10%;">
+        </div>
+        <div style="aspect-ratio: 3/4; overflow: hidden; border: 1px solid #E5E5E5;">
+          <img src="images/grupo-estudio.jpeg" alt="SAYUMA" style="width: 100%; height: 100%; object-fit: cover; object-position: center 15%;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="manifesto" style="background: var(--branco); color: var(--preto);">
+    <p class="titulo-sub" style="color: var(--cinza-urbano); margin-bottom: var(--esp-md);">Fala connosco</p>
+    <h2 class="manifesto__titulo" style="color: var(--preto); font-size: clamp(1.8rem, 4vw, 3rem);">Pronto para vestir<br>a tua identidade?</h2>
+    <a href="contactos.html" class="btn btn--preto">Contactar SAYUMA</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__marca">
+            <img src="assets/logo-sayuma.png" alt="SAYUMA">
+            SAYUMA
+          </div>
+          <p class="footer__slogan">"A tua presença, sem tradução."</p>
+        </div>
+        <div>
+          <p class="footer__titulo">Navegação</p>
+          <div class="footer__links">
+            <a href="index.html" class="footer__link">Início</a>
+            <a href="produtos.html" class="footer__link">Produtos</a>
+            <a href="sobre.html" class="footer__link">Sobre</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__titulo">Ajuda</p>
+          <div class="footer__links">
+            <a href="faq.html" class="footer__link">FAQ</a>
+            <a href="contactos.html" class="footer__link">Contactos</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__titulo">Social</p>
+          <div class="footer__links">
+            <a href="#" class="footer__link">Instagram — em breve</a>
+            <a href="#" class="footer__link">TikTok — em breve</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2027 SAYUMA. Todos os direitos reservados.</span>
+        <span>Angola</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/produtos.js"></script>
+  <script src="data/contactos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

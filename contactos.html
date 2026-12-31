@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactos SAYUMA — Streetwear angolano.">
+  <meta name="theme-color" content="#000000">
+  <title>Contactos — SAYUMA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo"><img src="assets/logo-sayuma.png" alt="SAYUMA">SAYUMA</a>
+    <div class="nav__links">
+      <a href="index.html" class="nav__link">Início</a>
+      <a href="produtos.html" class="nav__link">Produtos</a>
+      <a href="sobre.html" class="nav__link">Sobre</a>
+      <a href="faq.html" class="nav__link">FAQ</a>
+      <a href="contactos.html" class="nav__link nav__link--active">Contactos</a>
+    </div>
+    <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="nav__menu-overlay">
+    <a href="index.html" class="nav__link">Início</a>
+    <a href="produtos.html" class="nav__link">Produtos</a>
+    <a href="sobre.html" class="nav__link">Sobre</a>
+    <a href="faq.html" class="nav__link">FAQ</a>
+    <a href="contactos.html" class="nav__link">Contactos</a>
+  </div>
+
+  <div class="page-header">
+    <div class="container">
+      <p class="titulo-sub" style="color: var(--cinza-urbano); margin-bottom: var(--esp-md);">Fala connosco</p>
+      <h1 class="titulo-grande" style="color: var(--branco); margin-bottom: var(--esp-md);">Contactos</h1>
+      <div class="page-header__linha"></div>
+    </div>
+  </div>
+
+  <section class="seccao">
+    <div class="container">
+      <p style="color: var(--cinza-urbano); max-width: 550px; margin-bottom: var(--esp-2xl); line-height: 1.7; font-size: 1.05rem;">
+        Tens interesse num produto, queres saber mais sobre a marca ou fazer uma encomenda? Entra em contacto através de um dos nossos canais oficiais.
+      </p>
+
+      <div class="contactos-grid">
+        <a href="#" class="contacto-card animar" style="text-decoration:none;">
+          <svg class="contacto-card__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          <p class="contacto-card__titulo">WhatsApp</p>
+          <p class="contacto-card__valor" id="val-whatsapp">A definir</p>
+        </a>
+
+        <a href="#" class="contacto-card animar" style="text-decoration:none;">
+          <svg class="contacto-card__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <p class="contacto-card__titulo">Email</p>
+          <p class="contacto-card__valor" id="val-email">A definir</p>
+        </a>
+
+        <a href="#" class="contacto-card animar" style="text-decoration:none;">
+          <svg class="contacto-card__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <p class="contacto-card__titulo">Instagram</p>
+          <p class="contacto-card__valor" id="val-instagram">@sayuma</p>
+        </a>
+
+        <div class="contacto-card animar">
+          <svg class="contacto-card__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <p class="contacto-card__titulo">Localização</p>
+          <p class="contacto-card__valor" id="val-localizacao">Angola</p>
+        </div>
+
+        <div class="contacto-card animar">
+          <svg class="contacto-card__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <p class="contacto-card__titulo">Horário</p>
+          <p class="contacto-card__valor" id="val-horario">A definir</p>
+        </div>
+
+        <a href="#" class="contacto-card animar" style="text-decoration:none;">
+          <svg class="contacto-card__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <p class="contacto-card__titulo">Telefone</p>
+          <p class="contacto-card__valor" id="val-telefone">A definir</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="manifesto animar">
+    <h2 class="manifesto__titulo">A tua presença,<br>sem tradução.</h2>
+    <p class="manifesto__texto">Veste SAYUMA. Vive com atitude.</p>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__marca"><img src="assets/logo-sayuma.png" alt="SAYUMA">SAYUMA</div><p class="footer__slogan">"A tua presença, sem tradução."</p></div>
+        <div><p class="footer__titulo">Navegação</p><div class="footer__links"><a href="index.html" class="footer__link">Início</a><a href="produtos.html" class="footer__link">Produtos</a><a href="sobre.html" class="footer__link">Sobre</a></div></div>
+        <div><p class="footer__titulo">Ajuda</p><div class="footer__links"><a href="faq.html" class="footer__link">FAQ</a><a href="contactos.html" class="footer__link">Contactos</a></div></div>
+        <div><p class="footer__titulo">Social</p><div class="footer__links"><a href="#" class="footer__link">Instagram — em breve</a></div></div>
+      </div>
+      <div class="footer__bottom"><span>© 2027 SAYUMA. Todos os direitos reservados.</span><span>Angola</span></div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof contactosInfo !== 'undefined') {
+        var w = document.getElementById('val-whatsapp');
+        if (w) w.textContent = contactosInfo.whatsapp ? '+' + contactosInfo.whatsapp : 'A definir';
+        var e = document.getElementById('val-email');
+        if (e) e.textContent = contactosInfo.email || 'A definir';
+        var i = document.getElementById('val-instagram');
+        if (i) i.textContent = contactosInfo.instagram ? '@' + contactosInfo.instagram : '@sayuma';
+        var l = document.getElementById('val-localizacao');
+        if (l) l.textContent = contactosInfo.localizacao || 'Angola';
+        var h = document.getElementById('val-horario');
+        if (h) h.textContent = contactosInfo.horario || 'A definir';
+        var t = document.getElementById('val-telefone');
+        if (t) t.textContent = contactosInfo.telefone || 'A definir';
+      }
+    });
+  </script>
+  <script src="data/produtos.js"></script>
+  <script src="data/contactos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

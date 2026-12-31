@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de produtos SAYUMA — Streetwear angolano.">
+  <meta name="theme-color" content="#000000">
+  <title>Produtos — SAYUMA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">
+      <img src="assets/logo-sayuma.png" alt="SAYUMA">
+      SAYUMA
+    </a>
+    <div class="nav__links">
+      <a href="index.html" class="nav__link">Início</a>
+      <a href="produtos.html" class="nav__link nav__link--active">Produtos</a>
+      <a href="sobre.html" class="nav__link">Sobre</a>
+      <a href="faq.html" class="nav__link">FAQ</a>
+      <a href="contactos.html" class="nav__link">Contactos</a>
+    </div>
+    <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="nav__menu-overlay">
+    <a href="index.html" class="nav__link">Início</a>
+    <a href="produtos.html" class="nav__link">Produtos</a>
+    <a href="sobre.html" class="nav__link">Sobre</a>
+    <a href="faq.html" class="nav__link">FAQ</a>
+    <a href="contactos.html" class="nav__link">Contactos</a>
+  </div>
+
+  <div class="page-header">
+    <div class="container">
+      <p class="titulo-sub" style="color: var(--cinza-urbano); margin-bottom: var(--esp-md);">Catálogo</p>
+      <h1 class="titulo-grande page-header__titulo" style="color: var(--branco);">Produtos</h1>
+      <div class="page-header__linha"></div>
+    </div>
+  </div>
+
+  <section class="seccao">
+    <div class="container">
+      <div class="filtros">
+        <div class="filtros__cats">
+          <button class="filtro-cat filtro-cat--ativo" data-categoria="todas">Todas</button>
+          <button class="filtro-cat" data-categoria="t-shirts">T-Shirts</button>
+        </div>
+        <div class="filtros__direita">
+          <div class="filtros__pesquisa">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input type="text" id="pesquisa" placeholder="Pesquisar...">
+          </div>
+          <div class="filtros__ordenacao">
+            <select id="ordenacao">
+              <option value="novidade">Novidades</option>
+              <option value="nome">Nome A-Z</option>
+              <option value="preco-asc">Preço: Crescente</option>
+              <option value="preco-desc">Preço: Decrescente</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-produtos" id="grelhaProdutos"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__marca"><img src="assets/logo-sayuma.png" alt="SAYUMA">SAYUMA</div><p class="footer__slogan">"A tua presença, sem tradução."</p></div>
+        <div><p class="footer__titulo">Navegação</p><div class="footer__links"><a href="index.html" class="footer__link">Início</a><a href="produtos.html" class="footer__link">Produtos</a><a href="sobre.html" class="footer__link">Sobre</a></div></div>
+        <div><p class="footer__titulo">Ajuda</p><div class="footer__links"><a href="faq.html" class="footer__link">FAQ</a><a href="contactos.html" class="footer__link">Contactos</a></div></div>
+        <div><p class="footer__titulo">Social</p><div class="footer__links"><a href="#" class="footer__link">Instagram — em breve</a></div></div>
+      </div>
+      <div class="footer__bottom"><span>© 2027 SAYUMA. Todos os direitos reservados.</span><span>Angola</span></div>
+    </div>
+  </footer>
+
+  <script src="data/produtos.js"></script>
+  <script src="data/contactos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

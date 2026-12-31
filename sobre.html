@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sobre a SAYUMA — Streetwear angolano.">
+  <meta name="theme-color" content="#000000">
+  <title>Sobre — SAYUMA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo"><img src="assets/logo-sayuma.png" alt="SAYUMA">SAYUMA</a>
+    <div class="nav__links">
+      <a href="index.html" class="nav__link">Início</a>
+      <a href="produtos.html" class="nav__link">Produtos</a>
+      <a href="sobre.html" class="nav__link nav__link--active">Sobre</a>
+      <a href="faq.html" class="nav__link">FAQ</a>
+      <a href="contactos.html" class="nav__link">Contactos</a>
+    </div>
+    <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="nav__menu-overlay">
+    <a href="index.html" class="nav__link">Início</a>
+    <a href="produtos.html" class="nav__link">Produtos</a>
+    <a href="sobre.html" class="nav__link">Sobre</a>
+    <a href="faq.html" class="nav__link">FAQ</a>
+    <a href="contactos.html" class="nav__link">Contactos</a>
+  </div>
+
+  <div class="sobre-hero">
+    <div class="container">
+      <p class="titulo-sub" style="color: var(--cinza-urbano); margin-bottom: var(--esp-md);">A Marca</p>
+      <h1 class="titulo-grande" style="color: var(--branco); margin-bottom: var(--esp-md);">SAYUMA</h1>
+      <div style="width: 50px; height: 3px; background: var(--vermelho);"></div>
+    </div>
+  </div>
+
+  <section class="seccao">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--esp-3xl);">
+        <div class="animar">
+          <div class="sobre-bloco">
+            <div class="sobre-bloco__num">01</div>
+            <h2 class="sobre-bloco__titulo">Origem</h2>
+            <p class="sobre-bloco__texto">A SAYUMA nasce em Angola, inspirada pela energia das cidades, pela cultura jovem e pela vontade de criar algo autêntico. Uma marca feita por angolanos, para angolanos e para o mundo.</p>
+          </div>
+          <div class="sobre-bloco">
+            <div class="sobre-bloco__num">02</div>
+            <h2 class="sobre-bloco__titulo">Conceito</h2>
+            <p class="sobre-bloco__texto">Cada peça SAYUMA é uma declaração. Não é apenas roupa — é uma forma de estar, de se posicionar e de comunicar sem precisar de palavras. O nome SAYUMA carrega a força de uma presença que se sente.</p>
+          </div>
+        </div>
+        <div class="animar">
+          <div class="sobre-bloco">
+            <div class="sobre-bloco__num">03</div>
+            <h2 class="sobre-bloco__titulo">Identidade</h2>
+            <p class="sobre-bloco__texto">Urbana, criativa e sofisticada. A SAYUMA posiciona-se no cruzamento entre o streetwear global e a identidade angolana, criando peças que falam a linguagem da rua com elegância contemporânea.</p>
+          </div>
+          <div class="sobre-bloco">
+            <div class="sobre-bloco__num">04</div>
+            <h2 class="sobre-bloco__titulo">Visão</h2>
+            <p class="sobre-bloco__texto">Ser referência no streetwear africano, representando Angola com qualidade, autenticidade e design no panorama da moda contemporânea.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: var(--esp-4xl);" class="animar">
+        <p class="titulo-sub" style="margin-bottom: var(--esp-md);">O que nos define</p>
+        <h2 class="titulo-seccao" style="margin-bottom: var(--esp-xl);">Valores</h2>
+        <div class="valores-grid">
+          <div class="valor-card">
+            <h3 class="valor-card__titulo">Autenticidade</h3>
+            <p class="valor-card__texto">Cada peça carrega a essência real da cultura que nos inspira. Sem imitações, sem atalhos.</p>
+          </div>
+          <div class="valor-card">
+            <h3 class="valor-card__titulo">Criatividade</h3>
+            <p class="valor-card__texto">Design que pensa fora da caixa, que surpreende e que marca posição no universo streetwear.</p>
+          </div>
+          <div class="valor-card">
+            <h3 class="valor-card__titulo">Qualidade</h3>
+            <p class="valor-card__texto">Materiais cuidadosamente seleccionados e acabamento que honra cada detalhe.</p>
+          </div>
+          <div class="valor-card">
+            <h3 class="valor-card__titulo">Identidade</h3>
+            <p class="valor-card__texto">Orgulho angolano em cada peça. Uma marca que representa uma geração e uma cultura.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="manifesto animar">
+    <h2 class="manifesto__titulo">A tua presença,<br>sem tradução.</h2>
+    <p class="manifesto__texto">Veste SAYUMA. Vive com atitude.</p>
+    <a href="produtos.html" class="btn btn--vermelho">Explorar Produtos</a>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__marca"><img src="assets/logo-sayuma.png" alt="SAYUMA">SAYUMA</div><p class="footer__slogan">"A tua presença, sem tradução."</p></div>
+        <div><p class="footer__titulo">Navegação</p><div class="footer__links"><a href="index.html" class="footer__link">Início</a><a href="produtos.html" class="footer__link">Produtos</a><a href="sobre.html" class="footer__link">Sobre</a></div></div>
+        <div><p class="footer__titulo">Ajuda</p><div class="footer__links"><a href="faq.html" class="footer__link">FAQ</a><a href="contactos.html" class="footer__link">Contactos</a></div></div>
+        <div><p class="footer__titulo">Social</p><div class="footer__links"><a href="#" class="footer__link">Instagram — em breve</a></div></div>
+      </div>
+      <div class="footer__bottom"><span>© 2027 SAYUMA. Todos os direitos reservados.</span><span>Angola</span></div>
+    </div>
+  </footer>
+
+  <script src="data/produtos.js"></script>
+  <script src="data/contactos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
