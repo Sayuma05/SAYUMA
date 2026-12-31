@@ -57,7 +57,7 @@ const produtos = [
     novidade: true
   },
   {
-    id: "nova-geracao-cinzento-004",
+    id: "nova-geracao-cinzento-006",
     nome: "Camiseta Oversized SAYUMA — Castanha",
     preco: 20000,
     categoria: "t-shirts",
@@ -91,7 +91,7 @@ const produtos = [
     novidade: true
   },
   {
-    id: "nova-geracao-preto-logo-006",
+    id: "nova-geracao-preto-logo-004",
     nome: "Camiseta Oversized SAYUMA — Cinzenta",
     preco: 18000,
     categoria: "t-shirts",
