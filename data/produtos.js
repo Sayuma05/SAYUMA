@@ -58,7 +58,7 @@ const produtos = [
   },
   {
     id: "nova-geracao-cinzento-004",
-    nome: "Camiseta Oversized SAYUMA — Cinzento",
+    nome: "Camiseta Oversized SAYUMA — Castanha",
     preco: 20000,
     categoria: "t-shirts",
     descricao: "Camiseta oversized em cinzento mescla com estampa editorial 'NOVA GERAÇÃO' nas costas. O tom cinzento oferece um equilíbrio perfeito entre o discreto e o statement. Design gráfico que celebra a identidade africana com linguagem contemporânea. Corte amplo e confortável em algodão premium. Versátil para o dia a dia urbano, combina facilmente com jeans, calças cargo ou shorts.",
@@ -66,16 +66,16 @@ const produtos = [
     tamanhos: ["S", "M", "L", "XL"],
     referencia: "SY-NG-004",
     disponibilidade: "disponivel",
-    imagem: "images/tshirt-cinzenta-costas.jpeg",
+    imagem: "images/tshirt-castanha-oversized.jpeg",
     imagensGaleria: [
-      "images/tshirt-cinzenta-costas.jpeg"
+      "images/tshirt-castanha-oversized.jpeg"
     ],
     destaque: true,
     novidade: true
   },
   {
     id: "nova-geracao-castanho-005",
-    nome: "Camiseta Oversized SAYUMA — Castanho",
+    nome: "Camiseta Oversized SAYUMA — Branca",
     preco: 18000,
     categoria: "t-shirts",
     descricao: "Camiseta oversized em castanho terra com logo SAYUMA em branco no peito. Design minimalista e sofisticado que privilegia a elegância do símbolo da marca. O tom castanho quente transmite autenticidade e conexão com as raízes. Algodão premium de alta qualidade com caimento amplo e confortável. Perfeita para quem prefere uma declaração subtil mas igualmente poderosa. Combina na perfeição com peças em tons neutros ou brancas.",
@@ -83,16 +83,16 @@ const produtos = [
     tamanhos: ["S", "M", "L", "XL"],
     referencia: "SY-NG-005",
     disponibilidade: "disponivel",
-    imagem: "images/tshirt-castanha-oversized.jpeg",
+    imagem: "images/tshirt-branca-oversized.jpeg",
     imagensGaleria: [
-      "images/tshirt-castanha-oversized.jpeg"
+      "images/tshirt-branca-oversized.jpeg"
     ],
     destaque: false,
     novidade: true
   },
   {
     id: "nova-geracao-preto-logo-006",
-    nome: "Camiseta Oversized SAYUMA — Preto",
+    nome: "Camiseta Oversized SAYUMA — Cinzenta",
     preco: 18000,
     categoria: "t-shirts",
     descricao: "Camiseta oversized preta com logo SAYUMA em branco no peito. O clássico atemporal que nunca sai de moda. O contraste entre o preto profundo e o branco do logo cria uma declaração visual poderosa na sua simplicidade. Algodão premium com acabamento suave. Corte amplo que oferece conforto e versatilidade. A peça essencial do guarda-roupa streetwear, perfeita para qualquer ocasião.",
